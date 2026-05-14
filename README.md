@@ -112,13 +112,17 @@ global-military-analytics-dashboard/
 
 
 ### Nation Overview Dashboard
-![Nation Overview](screenshots/nation-overview.png)
+<img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/7c35d5dd-a5af-40c5-a6c9-9e522dba2fc2" />
+
+
 
 ### Compare Powers Dashboard
-![Compare Powers](screenshots/compare-powers.png)
+<img width="1302" height="722" alt="image" src="https://github.com/user-attachments/assets/7851e31a-fb5a-4b32-a8ef-f9c8dd1e9993" />
+
 
 ### Coalition Builder Dashboard
-![Coalition Builder](screenshots/coalition-builder.png)
+<img width="1305" height="730" alt="image" src="https://github.com/user-attachments/assets/513f210a-574f-488f-aba1-95bc888d0a47" />
+
 
 ---
 
